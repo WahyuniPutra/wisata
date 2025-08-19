@@ -1,0 +1,2 @@
+[08-Jan-2024 09:11:31 UTC] PHP Notice:  Undefined index: data_admin in /home/itedomyi/public_html/ppob/admin/proses/tagihan/p_bayar_tagihan.php on line 5
+[08-Jan-2024 09:11:31 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/itedomyi/public_html/ppob/admin/proses/tagihan/p_bayar_tagihan.php on line 5

@@ -1,0 +1,14 @@
+[17-Dec-2023 02:17:30 UTC] PHP Notice:  Undefined index: saldo_limit in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 20
+[17-Dec-2023 02:25:43 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 20
+[17-Dec-2023 02:25:43 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 20
+[17-Dec-2023 02:25:43 UTC] PHP Notice:  Undefined index: saldo_limit in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 21
+[17-Dec-2023 02:27:34 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 14
+[17-Dec-2023 02:27:34 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 14
+[17-Dec-2023 02:28:37 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 14
+[17-Dec-2023 02:28:37 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 14
+[17-Dec-2023 02:29:07 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 14
+[17-Dec-2023 02:29:07 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 14
+[17-Dec-2023 02:29:33 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 14
+[17-Dec-2023 02:29:33 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 14
+[17-Dec-2023 02:37:27 UTC] PHP Notice:  Undefined index: saldo_limit in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 21
+[17-Dec-2023 02:39:18 UTC] PHP Notice:  Undefined index: saldo_limit in /home/itedomyi/public_html/ppob_v1.3.1/admin/proses/topup/p_confirm_topup.php on line 21

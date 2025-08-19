@@ -1,0 +1,3 @@
+[03-Nov-2023 16:35:37 UTC] PHP Notice:  Undefined index: data_admin in /home/itedomyi/public_html/ppob/admin/proses/member/p_update_member.php on line 4
+[15-Nov-2023 12:22:45 UTC] PHP Notice:  Undefined index: data_admin in /home/itedomyi/public_html/ppob/admin/proses/member/p_update_member.php on line 4
+[15-Nov-2023 12:22:45 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/itedomyi/public_html/ppob/admin/proses/member/p_update_member.php on line 4

@@ -1,0 +1,8 @@
+[05-Nov-2023 11:13:11 UTC] PHP Notice:  Undefined index: data_admin in /home/itedomyi/public_html/ppob/admin/proses/produk/p_add_produk.php on line 12
+[24-Nov-2023 13:54:21 UTC] PHP Notice:  Undefined index: desk in /home/itedomyi/public_html/ppob/admin/proses/produk/p_update_produk.php on line 6
+[24-Nov-2023 13:55:16 UTC] PHP Notice:  Undefined index: desk in /home/itedomyi/public_html/ppob/admin/proses/produk/p_update_produk.php on line 6
+[24-Nov-2023 13:56:16 UTC] PHP Notice:  Undefined index: desk in /home/itedomyi/public_html/ppob/admin/proses/produk/p_update_produk.php on line 6
+[25-Nov-2023 16:06:55 UTC] PHP Notice:  Undefined index: desk in /home/itedomyi/public_html/ppob/admin/proses/produk/p_update_produk.php on line 6
+[28-Nov-2023 04:35:29 UTC] PHP Notice:  Undefined index: data_admin in /home/itedomyi/public_html/ppob/admin/proses/produk/p_archive_produk.php on line 4
+[28-Nov-2023 04:35:29 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/itedomyi/public_html/ppob/admin/proses/produk/p_archive_produk.php on line 4
+[29-Nov-2023 16:31:52 UTC] PHP Notice:  Undefined index: desk in /home/itedomyi/public_html/ppob/admin/proses/produk/p_update_produk.php on line 6
